@@ -102,3 +102,17 @@ This is the issue the whole application turns on, so it is stated plainly.
 | Typhoon / frost | Standard for Fukuoka fruit growing; insurance via 農業共済/収入保険； frost is mainly a peach-bloom issue |
 | Prices lower than modelled | Model uses wholesale-level prices (FACTCHECK.md #49–50); direct sales are upside, not assumption |
 | Subsidy assumptions | The base financial model assumes **no subsidy income at all** — see [03-finance-and-subsidies.md](03-finance-and-subsidies.md) for why |
+
+## 8. Land market reality (local intel, Dec 2026)
+
+*Added 26 Dec 2026 from a Munakata farming contact and listing checks. This updates the purchase-price basis in [03-finance-and-subsidies.md](03-finance-and-subsidies.md), which used the Fukuoka published average (~¥920,000/10a for 畑）.*
+
+- **Local transaction reality:** good, improved （基盤整備済み） paddy tops out around **¥400,000/10a** locally. Poorer paddy, fields and orchard land trade cheaper, sometimes **free** depending on place and condition.
+- **Public listings are the overpriced leftovers.** Dec 2026 checks in Munakata: a sloped 876 m² field with no road frontage listed at ¥600,000 (~¥685,000/10a — above the local ceiling for *good* land); cheapest other farm listing ¥500,000/503 m² (~¥994,000/10a); larger parcels priced for development/conversion, not farming. Actual farmland transactions in Munakata median ~¥600,000 total per transaction (MLIT data via うちの相場ドットコム, Nov 2026).
+- **Best deals come through the local network after certification/credibility is established** — committee, 機構, JA, 4H/青壮年部， farming friends — not from portals. Land search is therefore a relationships project first, a listings project second (see [operations/events-and-community.md](operations/events-and-community.md)).
+- **Buying is easy; exiting is hard.** Once you own farmland, finding a buyer is difficult because renting is cheap (~¥6,000–12,000/10a/yr). Treat purchase as effectively permanent: succession/exit (family succession, sale to a neighbouring farmer, 農地バンク matching, or long-term holding with management outsourced) must be thought through **before** buying, not after. This is the strongest argument for choosing the parcel carefully — road frontage, water, zoning (incl. any future café idea, see [operations/farm-cafe.md](operations/farm-cafe.md)), and neighbour relations.
+- Preference remains **buying over renting** (permanent orchard), with eyes open on exit.
+
+## 9. Later-phase option: onsite café
+
+An onsite café using own fruit is documented as a **Year 4+ option**, not part of establishment: seasonal weekend operation, narrow menu, permits dominated by land-use (conversion/urban-planning) rather than food licensing, and weekend-labour collision with harvest. Full analysis: [operations/farm-cafe.md](operations/farm-cafe.md). If the café is a serious goal, parcel zoning must be checked **before** land purchase.

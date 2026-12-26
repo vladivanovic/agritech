@@ -117,3 +117,15 @@ Note: fixed asset tax now appears **only** in operating costs, on land the plan 
 
 - Base case: **self-funded from savings/salary**, given §2. This is also the simplest story at committee interview:資金繰り (funding) is a stated item in the application annex.
 - If borrowing were needed: ordinary JFC agricultural loans and JA loans exist at low policy rates, but the 0% 青年等就農資金 is certification-gated and excludes land. Do not write any loan into the application unless it is actually arranged — the form asks for funding that is *certain*, not hoped for.
+
+## 6. Land-price basis update (Dec 2026)
+
+The model's land line (¥920,000/10a, Fukuoka published 畑 average) is a **conservative ceiling, not a target**. Local intel (Dec 2026): good improved paddy max ~¥400,000/10a in Munakata; poorer/orchard land cheaper, sometimes free; public listings are overpriced relative to transactions (median Munakata farmland transaction ~¥600,000 total). At ¥400,000/10a, 0.4 ha land cost falls from ¥3,680,000 to **¥1,600,000**, cutting Year-0 outlay to ~¥4.9M and pulling cumulative break-even forward by roughly two years on the same assumptions. Do not budget the saving until a real parcel is priced — but do not pay portal prices either. See [01-overview-and-strategy.md](01-overview-and-strategy.md) §8.
+
+Other Dec 2026 cost updates feeding this model:
+- Nursery trees: budget ¥800–1,800/tree (1–2 yr grafted) vs ¥2,000–3,000 assumed — small saving.
+- Used equipment (Fukuoka listings): small power sprayer ~¥77,000, radio-control sprayer ¥200,000–330,000, tillers ~¥140,000 — see [operations/propagation-and-used-equipment.md](operations/propagation-and-used-equipment.md). The ¥800,000 machinery line can likely be met used for less, or buy better kit for the same money.
+- Sales fees: 道の駅むなかた 12% (14% refrigerated); JA total deductions benchmark 15–20% — the model's packing/shipping/sales-fees line (¥100,000 by Y5) is probably **light** at mature volumes; at ¥5.7M gross, 12–17% fees alone are ¥0.7–1.0M. Rebuild the mature-year line with channel mix from [operations/sales-channels.md](operations/sales-channels.md) before relying on Year 7–8 break-even.
+- Pack-out: model revenue implicitly assumes all harvested weight sells at blended price; at ~80% fresh pack-out the blend must be earned on saleable weight, with 規格外 diverted to lower-price outlets.
+- Labour: mature orchard ~900–1,100 h/yr all-in ([operations/labour-plan.md](operations/labour-plan.md)); hired-labour line (¥100,000 by Y5) likely needs to grow at maturity.
+- Tax: blue-return loss carry-forward and tree-cost capitalisation change early-year cash/tax shape — see [operations/tax-and-bookkeeping.md](operations/tax-and-bookkeeping.md).

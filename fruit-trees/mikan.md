@@ -102,3 +102,38 @@ Model figures used in the project finance plan (per tree):
 - **Cold damage** is the standing climate risk in a cold snap; site selection is the mitigation.
 - **Biennial bearing** if thinning is skipped — a labour-discipline issue for a weekend grower.
 - Harvest (Oct–Jan) falls in a relatively manageable window for a side business, one reason mikan is the backbone crop here.
+
+## Rootstock （台木） and nursery sourcing
+
+*Added 26 Dec 2026.*
+
+- **カラタチ (trifoliate orange)** — the standard: cold-hardy, tristeza-immune, high fruit quality, semi-dwarfing (mature trees can still exceed 3 m). Default choice. Scion cold limit (~−5 to −6 °C) still governs site choice; rootstock won't rescue a frost pocket.
+- **ヒリュウ (dwarfing karatachi mutant)** — tree volume ~30–40% of karatachi, ~2 m height, earlier fruiting, higher sugar in trials (13.8 vs 12.9 °Brix, Nagasaki) but smaller fruit; shallow roots = drought-sensitive, **requires irrigation and firm staking** (typhoon lodging). Attractive for low trees/easy harvest **only if water is secured first**; otherwise karatachi.
+- Other rootstocks (sour orange, citrumelo, citrange, Cleopatra) — no evidence of routine Kyushu nursery availability for satsuma; treat as unavailable unless a nursery confirms.
+- **Sourcing:** 田主丸 (Tanushimaru, Kurume) is Japan's fruit-nursery district. Indicative 2026 retail: 1-year grafted ~¥800–1,060/tree in bulk sets, 2-year ~¥865–1,783, 3-year large ~¥2,750–3,630. Commercial bulk via JA/nursery is quote-only. Budget **¥800–1,800/tree** for 1–2-year trees at orchard scale. Specify rootstock, confirm variety licence status and virus-free certification; bare-root delivery is winter.
+
+Sources: https://www.pref.nagasaki.jp/uploads/2022/07/1657695874.pdf ; https://rkb.jp/contents/202411/192378/
+
+## Fruit quality — sugar, acid, sheet mulch
+
+*Added 26 Dec 2026. Detail and channel implications: [../operations/sales-channels.md](../operations/sales-channels.md).*
+
+- **Premium threshold (widely used): sugar ≥12° Brix, acid ≤1.0%.** Saga harvest targets under sheet mulch: extra-early 11.0°, early 12.0°, normal 13.0°, acid 1.00 g/100 ml. JAむなかた brand 姫神 numeric spec is unpublished — assume 12°+ class until JA confirms.
+- **シートマルチ (sheet mulch):** white/porous sheet from early summer (Munakata JA practice: covering dates set per orchard, mid-June to late July) blocks rain, imposes mild water stress, reflects light; effect ~30–40 days after covering. Risk: over-stress in dry autumns (small, high-acid fruit) — manage with irrigation (50 L/tree × 2–3) and sheet opening.
+- **Cost:** surface mulch material ~¥41,000–90,000/10a, 4–5 year life, plus pins/labour. Upgraded S-マルチ (buried root barrier + irrigation) ~¥321,000–579,000/10a installed.
+- **Payoff:** Ehime trials — sugar +1.2 to +1.7°, brand-fruit rate +11.5 points, grower price **+~¥29–30/kg** vs ~¥7/kg added cost. Quality is worth roughly +8–13%/kg; it is the main lever between farm-stand and premium prices.
+
+Sources: https://www.pref.saga.lg.jp/kiji00323025/3_23025_241820_up_z2v2pk6d.pdf ; https://www.pref.ehime.jp/uploaded/life/153240_319669_misc.pdf ; https://www.naro.go.jp/PUBLICITY_REPORT/publication/files/s_multi_manual_20200630_1.pdf
+
+## Soil testing, water, storage, wind
+
+*Added 26 Dec 2026.*
+
+- **Soil diagnosis （土壌診断）:** JAむなかた accepts samples (analysis via JA全農ふくれん土壌診断センター, Tachiarai, 0942-77-5214); fee not published — budget ¥1,000–3,300/sample via JA, 2–4 weeks, several samples by block/depth. Citrus targets (Tokushima standard, loam/clay): **pH(H₂O) 6.0–6.5**, EC 0.10–0.25 dS/m; prefectural standards differ (Nagasaki lists mikan pH 5.0–6.0) — follow the Fukuoka JA sheet's own interpretation. Drainage/water table and coastal salinity matter more than small pH differences. Effective rooting depth ≥1 m desirable.
+- **Water:** summer use ~3 mm/day; drought irrigation 20–30 mm every 7–10 days (for 0.4 ha: 80–120 t per watering). Drip design demand is far lower: 1–2 mm/day (4–8 t/day for 0.4 ha). Moderate dryness benefits satsuma sugar — irrigate when leaf curl doesn't recover by morning. **Parcel water status is the critical unknown:** pond/canal beneficiary area, season, fees; river abstraction needs 水利権 permission — you cannot simply pump. Wells: shallow ≤30 m ~¥300,000–800,000, deep ~¥800,000–2,000,000+ (quote locally; test EC — coastal wells can be brackish). Full marudori (mulch + drip + fertigation) ¥300,000–700,000/10a; simpler drip cheaper, source/pump/tank extra.
+- **Storage:** cure 予措 10–15 days ventilated (~5% weight loss), then 3–5 °C, ~85% RH (below ~0–3 °C risks chilling injury). 7.5 t ≈ 375 × 20 kg containers; holding the whole crop needs ~6.3坪 cold room, staggered harvest/JA shipment → 3–5坪 may suffice. Budget ¥1.5–2.5M installed for 5–6坪 incl. power (often 3-phase); specify humidity control. Shipping through JA玄海選果場 avoids most own-storage need.
+- **Transport:** parcel benchmark ¥660/10 kg box within Kyushu, ¥1,210 to Kanto — 7.5 t as 10 kg boxes is ¥495,000–910,000 freight alone. Kei/2 t truck for orchard-to-JA/local delivery is the usual middle option.
+- **Windbreaks:** net/hedge density ~60–70% optimal; protection ~10× height; typhoon wind mainly S–SW — protect those sides first. Living hedges (sugi, hinoki, maki, camellia) cheap but slow and shade edges. Artificial net materials benchmark ~¥567,000/100 m for 3 m height (DIY, 2025 prices) — two sides of a square 0.4 ha block ≈ ¥715,000 materials; typhoon-engineered orchard nets cost more.
+- **Branch support:** prop laden main branches, stake lodging-risk trees, tie young trees; wash salt off foliage after coastal typhoons (2–3 t/10a). Support stakes ~¥880–1,584 each retail; mainly a labour cost. ヒリュウ trees need staking from planting regardless.
+
+Sources: https://www.pref.tokushima.lg.jp/file/attachment/1021830.pdf ; https://www.naro.go.jp/publicity_report/publication/files/6daae16a0f4e2905b665517c52c2b882.pdf ; https://www.komeri.com/contents/event/23_cooler/ ; https://www.pref.yamaguchi.lg.jp/uploaded/attachment/207377.pdf ; https://www.maff.go.jp/j/saigai/taisaku_gaiyou/kazyu.html

@@ -6,7 +6,7 @@ A plan to **buy a small plot of farmland in Munakata City, Fukuoka Prefecture, a
 
 Buying farmland to farm it requires permission under **Article 3 of the Agricultural Land Act （農地法第3条）** from the **Munakata City Agricultural Committee （宗像市農業委員会）**. That permission — and honestly demonstrating that a full-time worker can still farm the land properly — is the centre of this project.
 
-> **Status (October 2026):** Research phase. The original AI-drafted research pack was fact-checked against official sources (see [FACTCHECK.md](FACTCHECK.md): 66 claims checked, 45 wrong) and this repository has been restructured and corrected on the basis of that report. No land has been bought and nothing has been submitted to the city yet.
+> **Status (December 2026):** Research phase. The original pack was fact-checked (see [FACTCHECK.md](FACTCHECK.md): 66 claims, 45 wrong) and restructured. Dec 2026 expansion added sales channels, quantified labour, fruit quality/rootstock/soil/water/storage, an onsite-café analysis, events/community routes, tax/bookkeeping, propagation and used-equipment pricing, local land-market intel, and a ready-to-send pre-consultation enquiry. No land bought, nothing submitted yet; next step is pre-consultation from 4 Jan 2027 (city hall closed 29 Dec–3 Jan).
 
 ## The one thing to understand first
 
@@ -26,6 +26,7 @@ The Article 3 permission criteria include **常時従事** — the acquirer (or 
 
 | Document | Contents |
 |---|---|
+| [application/pre-consultation-enquiry.md](application/pre-consultation-enquiry.md) | **Start here:** ready-to-send Japanese pre-consultation enquiry (fill-in blanks only, no personal data stored), with call-first instructions and English notes |
 | [application/munakata-article3-submission.md](application/munakata-article3-submission.md) | Draft Article 3 submission pack mirroring Munakata City's official forms （許可申請書 + 営農計画書 + attachment checklist). **All personal fields are fill-in placeholders** — complete it by hand with the committee. Download the official form files from the city (links inside) |
 
 ### Fruit-tree guides (one file per tree, same structure)
@@ -43,6 +44,12 @@ The Article 3 permission criteria include **常時従事** — the acquirer (or 
 | [operations/equipment-and-licences.md](operations/equipment-and-licences.md) | Equipment list at corrected prices, and what licences actually exist (and which don't) |
 | [operations/costs-reference.md](operations/costs-reference.md) | Corrected price reference: land, equipment, greenhouse, operating benchmarks |
 | [operations/pest-and-wildlife.md](operations/pest-and-wildlife.md) | Wild boar and other animal pest prevention, corrected |
+| [operations/sales-channels.md](operations/sales-channels.md) | 道の駅/JA/直売所/online/規格外 channels, fees, grading, pack-out rates |
+| [operations/labour-plan.md](operations/labour-plan.md) | Labour in hours: official benchmarks, picking rates, peaks vs weekend availability |
+| [operations/propagation-and-used-equipment.md](operations/propagation-and-used-equipment.md) | Grafting vs cuttings, rooting hormone (IBA) sourcing, used-equipment prices/links |
+| [operations/farm-cafe.md](operations/farm-cafe.md) | Onsite café option: concept, permits, land-use reality, Kyushu examples, costs |
+| [operations/events-and-community.md](operations/events-and-community.md) | Machinery/tech events (Kyushu big, Fukuoka small), 4H/青壮年部, support organisations |
+| [operations/tax-and-bookkeeping.md](operations/tax-and-bookkeeping.md) | 青色申告, agricultural vs café income, fruit-tree depreciation |
 
 ### Reference (secondary — not the core plan)
 
@@ -67,7 +74,7 @@ Greenhouse and field-crop material kept for future options. Greenhouse fruit tre
 
 This is a **public repository**. It deliberately contains **no personal data**: no home address, no family members' names or ages, no dates of birth, no residence-card details. Where the city's forms require such information, the documents use fill-in placeholders to be completed offline at submission time.
 
-## Key contacts (verified October 2026)
+## Key contacts (verified Oct–Dec 2026)
 
 | Who | Contact |
 |---|---|
@@ -75,3 +82,6 @@ This is a **public repository**. It deliberately contains **no personal data**: 
 | むなかた地域農業活性化機構 (new-farmer support) | 0940-36-7883 |
 | 福岡県北筑前普及指導センター (extension centre, Fukutsu) | 0940-43-8833 |
 | 道の駅むなかた | 0940-62-2715 |
+| 宗像市農林水産課 | 0940-36-0041 |
+| JAむなかた (main) | 0940-36-4110 |
+| 宗像・遠賀保健福祉環境事務所保健衛生課 (food permits) | 0940-36-3318 |
