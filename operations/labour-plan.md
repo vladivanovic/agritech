@@ -54,3 +54,21 @@ Sources: https://agriknowledge.affrc.go.jp/RN/2010790716.pdf ; Kumamoto mechanis
 - Peach/nashi official labour hours per 10a (MAFF 生産費） — pull before finalising crop mix.
 - Local casual-labour availability/rates in Munakata (JA labour matching, シルバー人材センター）.
 - Whether 道の駅 daily delivery fits weekday work pattern, or sales concentrate on weekends.
+
+## Friends helping pick — costed at a standard rate
+
+Planning rate: **¥1,200/hour** — a round standard casual rate, above the Fukuoka minimum wage of ¥1,114/hour from 4 Oct 2026 (Fukuoka Labour Bureau). Budget lunch/transport on top (~¥1,000/person/day) and thank-you fruit.
+
+Mature mikan picking is 120–150 h total. Scenarios for three friends helping on harvest weekends (6 productive hours/day each):
+
+| Scenario | Friend-hours | Cost at ¥1,200/h | + lunch/transport |
+|---|---|---|---|
+| 3 friends × 4 days | 72 h | ¥86,400 | ~¥98,000 |
+| 3 friends × 6 days | 108 h | ¥129,600 | ~¥148,000 |
+| 3 friends × 8 days (covers most of picking) | 144 h | ¥172,800 | ~¥197,000 |
+
+So **roughly ¥100,000–200,000/year at maturity** buys most of the mikan harvest with three friends — compare the finance model's casual-labour line of ¥100,000 by Year 5, which covers the light end only. Peach/pear harvest help would be additional, in shorter, less flexible windows.
+
+Notes:
+- Paying friends makes them workers for tax/insurance purposes if regular — keep records; casual one-off help with a thank-you payment still needs care with 労災 (workers' comp) if someone is hurt on ladders. Confirm arrangements before first paid harvest.
+- Friends are also the recruitment pool for cafe weekends later — same rate planning applies.
